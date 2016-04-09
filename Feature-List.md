@@ -69,6 +69,9 @@ Functional features
 * The site administrator can edit products (update their attributes) 
 * The site administrator can publish products (make them available for customers)
 * The site administrator can un-publish products (make them available for customers)
+* The site administrator can add product variants (make them available for selling)
+* The site administrator can edit product variants (make them available for selling)
+* When a product has variants, the buyer can choose them from the main product's page
 
 ### Purchase process
 
