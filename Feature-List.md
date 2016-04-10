@@ -12,10 +12,10 @@ Cards are used to track the progress, and can be also used for the communication
 Technical features
 -------------------
 
-* A Ruby on Rails application
-* [Shoppe][shoppe-github] e-commerce solution
-* Github repository
-* Cloud9 development environment
+* A Ruby on Rails application [Done]
+* [Shoppe][shoppe-github] e-commerce solution [Done]
+* Github repository [Done]
+* Cloud9 development environment [Done]
 * Ansible playbook
 * Vagrantfile
 * Staging on Heroku
@@ -65,12 +65,12 @@ Functional features
 
 ### Product management
 
-* The site administrator can add products (make them available for selling)
-* The site administrator can edit products (update their attributes) 
-* The site administrator can publish products (make them available for customers)
-* The site administrator can un-publish products (make them available for customers)
-* The site administrator can add product variants (make them available for selling)
-* The site administrator can edit product variants (make them available for selling)
+* The site administrator can add products (make them available for selling) [Done]
+* The site administrator can edit products (update their attributes) [Done]
+* The site administrator can publish products (make them available for customers) [Done]
+* The site administrator can un-publish products (make them available for customers) [Done]
+* The site administrator can add product variants (make them available for selling) [Done]
+* The site administrator can edit product variants (make them available for selling) [Done]
 * When a product has variants, the buyer can choose them from the main product's page
 
 ### Purchase process
