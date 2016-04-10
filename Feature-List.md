@@ -51,6 +51,7 @@ Design features
 * Mockups
 * Page designs
 * UI/UX enhancements
+    - Interactive turnable product view widget
 * [Styleguide][floretta-frontify] = the single place where all the above design requirements are collected and specified
 
 Functional features
