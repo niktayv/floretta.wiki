@@ -31,3 +31,6 @@ Create an Awesome 3D Interactive Object using only Images and jQuery http://www.
 Interactive 3D | A jQuery plugin to create draggable 3d views http://jquer.in/random-jquery-plugins-for-superior-websites/interactive-3d/ 
 
 Interactive 3D by Pete R. https://github.com/peachananr/interactive_3d 
+
+
+Turntable.js - A Responsive JQuery Slider http://polarnotion.github.io/turntable/ 
