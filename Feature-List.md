@@ -16,7 +16,7 @@ Technical features
 * [Shoppe][shoppe-github] e-commerce solution [Done]
 * Github repository [Done]
 * Cloud9 development environment [Done]
-* Ansible playbook
+* ~~Ansible playbook~~
 * ~~Vagrantfile~~ Dockerfile [Done]
 * Staging on Heroku
 * Automatic deployment to production
