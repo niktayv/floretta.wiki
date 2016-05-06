@@ -17,7 +17,7 @@ Technical features
 * Github repository [Done]
 * Cloud9 development environment [Done]
 * Ansible playbook
-* Vagrantfile
+* ~~Vagrantfile~~ Dockerfile [Done]
 * Staging on Heroku
 * Automatic deployment to production
 * Continuous integration
